@@ -175,7 +175,7 @@ project_root
 ```
 
 ## Create an application using a library of entities and converters
-* The process is similar to that described in [Create a simple JPA application](#markdown-header-create-a-simple-jpa-application).
+* The process is similar to that described in [Create a simple JPA application](#create-a-simple-jpa-application).
 * Just add library dependency as an usual dependency include in a maven project
 * sample `pom.xml`:
 ```xml
