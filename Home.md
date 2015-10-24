@@ -10,9 +10,9 @@ According to http://stackoverflow.com/a/6522308, if your application will not ru
 
 # Plugin usage:
 
-* [Create a library of entities and converters](#markdown-header-create-a-library-of-entities-and-converters)
-* [Create a simple JPA application](#markdown-header-create-a-simple-jpa-application)
-* [Create an application using a library of entities and converters](#markdown-header-create-an-application-using-a-library-of-entities-and-converters)
+* [Create a library of entities and converters](#create-a-library-of-entities-and-converters)
+* [Create a simple JPA application](#create-a-simple-jpa-application)
+* [Create an application using a library of entities and converters](#create-an-application-using-a-library-of-entities-and-converters)
 
 ## Create a library of entities and converters
 
