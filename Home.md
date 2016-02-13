@@ -17,7 +17,7 @@ According to http://stackoverflow.com/a/6522308, if your application will not ru
 ## Create a library of entities and converters
 
 * The plugin will scan project's source directory in order to get all JPA classes and list them in a generated file called `jpa-info.xml` (file will be stored under `META-INF`)
-* goal `create-jpa-info-xml` will be responsible by generating `META-INF/jpa-info.xml`
+* goal `create` will be responsible by generating `META-INF/jpa-info.xml`
 * Sample project structure:
 ```
 project_root
@@ -87,7 +87,7 @@ project_root
 ## Create a simple JPA application
 
 * `persistence.xml` should be prepared to be filtered by maven resource plugin.
-* A resource filter variable called `jpa-classes` will be exposed by `list-jpa-classes` goal.
+* A resource filter variable called `jpa-classes` will be exposed by `list` goal.
 * Exposed variable name can be changed via `filterProperty` mojo parameter
 * Sample project structure:
 ```
