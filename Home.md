@@ -143,7 +143,7 @@ project_root
 				<executions>
 					<execution>
 						<configuration>
-						<!-- if this property is not changed, default value is `jpa-classes` -->
+							<!-- if this property is not changed, default value is `jpa-classes` -->
 							<filterProperty>resource.filter.var</filterProperty>
 						</configuration>
 						<goals>
@@ -220,7 +220,7 @@ project_root
 				<executions>
 					<execution>
 						<configuration>
-						<!-- if this property is not changed, default value is `jpa-classes` -->
+							<!-- if this property is not changed, default value is `jpa-classes` -->
 							<filterProperty>resource.filter.var</filterProperty>
 						</configuration>
 						<goals>
