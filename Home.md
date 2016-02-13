@@ -63,7 +63,7 @@ project_root
 				<executions>
 					<execution>
 						<goals>
-							<goal>create-jpa-info-xml</goal>  
+							<goal>create</goal>  
 						</goals>
 					</execution>
 				</executions>
@@ -147,7 +147,7 @@ project_root
 							<filterProperty>resource.filter.var</filterProperty>
 						</configuration>
 						<goals>
-							<goal>list-jpa-classes</goal>
+							<goal>list</goal>
 						</goals>
 					</execution>
 				</executions>
@@ -167,7 +167,7 @@ project_root
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 	<persistence-unit name="com.example_sample-lib_jar_1.0-SNAPSHOTPU" transaction-type="RESOURCE_LOCAL">
-		<!-- classes will be included by resource filter plugin. This variable was set in `filterProperty` configuration of `list-jpa-classes` goal -->
+		<!-- classes will be included by resource filter plugin. This variable was set in `filterProperty` configuration of `list` goal -->
 		${resource.filter.var}
 	</persistence-unit>
 </persistence>
@@ -224,7 +224,7 @@ project_root
 							<filterProperty>resource.filter.var</filterProperty>
 						</configuration>
 						<goals>
-							<goal>list-jpa-classes</goal>
+							<goal>list</goal>
 						</goals>
 					</execution>
 				</executions>
